@@ -45,7 +45,7 @@ body {
 .page {
     display: flex;
     flex-direction: column;
-    max-width: 450px;
+    max-width: 45rem;
     margin: 0 auto;
 }
 
@@ -199,25 +199,62 @@ footer {
     color: hsl(228, 84%, 59%);
 }
 
-@media screen and (min-width: 56.25em) {
-    /* .page {
-        display: flex;
-        flex-direction: column;
-        max-width: 450px;
-        margin: 0 auto;
-    } */
-
+@media screen and (min-width: 100em) {
     .page {
-        border: 1px solid rebeccapurple;
-        max-width: 1440px;
+        max-width: 120rem;
+        height: 100dvh;
     }
 
     .topContent-container {
         display: flex;
         justify-content: space-between;
+        align-items: center;
+        margin-top: 1.5rem;
+        margin-top: 12.5%;
+
     }
 
-    /* .a {
+    .hero {
+        flex: 1;
+        padding-left: 1rem;
+    }
+
+    .hero_title_container {
+        padding: 0 .5rem;
+        max-width: 50rem;
+    }
+
+    .hero_title {
+        text-align: left;
+        font-size: 5.5rem;
+    }
+
+    .hero_text_container {
+        text-align: left;
+        font-size: 2rem;
+        max-width: 50rem;
+        padding: .5rem;
+    }
+
+    .social-proof-ratings {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        margin-top: 2.5rem;
+    }
+
+    .rating {
+        flex-direction: row;
+        align-items: center;
+        gap: 2rem;
+        max-width: 40rem;
+    }
+
+    .rating span {
+        text-align: left;
+    }
+
+    .a {
         align-self: flex-start;
     }
 
@@ -230,18 +267,65 @@ footer {
         align-self: flex-end;
     }
 
+    main {
+        flex-direction: column;
+        padding: 0 1rem;
+        margin-top: 2.5rem;
+        height: fit-content;
+    }
+
+    .social-proof-testimonials {
+        flex-direction: row;
+    }
+
+    .testimonial {
+        flex-direction: row;
+    }
+
+    .user-profile {
+        margin-bottom: 3.6rem;
+        padding-top: 3.6rem;
+    }
+
+    .img-container {
+        height: 65px;
+        width: 65px;
+        margin-right: 2rem;
+    }
+
+    .testimonial-data {
+        gap: .6rem;
+    }
+
+    .testimonial-name {
+        font-size: 2rem;
+    }
+
+    .testimonial-role {
+        font-size: 1.6rem;
+    }
+
+    .testimonial-text {
+        line-height: 1.2;
+        font-size: 1.9rem;
+        padding-bottom: 3.6rem;
+    }
+
+
     .x {
         align-self: flex-start;
     }
 
     .y {
         align-self: center;
-        margin: 2rem 0;
+        margin: 1.5rem 0;
     }
 
     .z {
         align-self: flex-end;
-    } */
+    }
 
-
+    footer {
+        margin-top: auto;
+    }
 }
